@@ -1,0 +1,15 @@
+# Ignore IntelliJ IDEA settings
+.idea/
+
+# Ignore build outputs
+target/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore log files
+*.log
+
+# Ignore temporary files
+*.tmp
